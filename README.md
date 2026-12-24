@@ -58,6 +58,10 @@ Requires [eeems/remarkable-toolchain](https://github.com/Eeems-Org/remarkable-to
 make all
 ```
 
+## Support
+
+For bug reports, feature requests, and questions, go to [support.scottlabs.io/p/rm-stylus](https://support.scottlabs.io/p/rm-stylus).
+
 ## License
 Copyright (C) 2026 Mitchell Scott
 
